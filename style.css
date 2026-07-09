@@ -1,0 +1,105 @@
+/* Общие стили для центрирования макета */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 800px;
+  padding: 20px;
+}
+
+/* Черная плашка заголовка */
+.main-title {
+  background-color: #000000;
+  color: #ffffff;
+  
+  /* Шрифт и размеры */
+  font-family: 'Arial Black', 'Arial', sans-serif;
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  
+  /* Внутренние отступы черной плашки */
+  padding: 16px 45px;
+  border-radius: 50px; 
+  display: inline-block;
+  margin-bottom: 60px;
+
+  /* Сочное белое размытие под буквами */
+  text-shadow: 0px 4px 12px rgba(255, 255, 255, 0.95),
+               0px 2px 6px rgba(255, 255, 255, 0.9);
+
+  /* Тень самой плашки */
+  box-shadow: 0 12px 18px rgba(0, 0, 0, 0.55);
+}
+
+/* ТА САМАЯ ЗЕЛЕНАЯ РАМКА ВОКРУГ ТЕКСТА */
+.text-border {
+  border: 2px solid #00ff66; /* Яркий зеленый цвет */
+  padding: 4px 12px;         /* Отступы от букв до рамки */
+  display: inline-block;
+  line-height: 1;
+}
+
+/* Сетка для выравнивания иконок в ряд */
+.apps-grid {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  align-items: flex-start;
+}
+
+/* Контейнер отдельного приложения */
+.app-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Обертка иконки */
+.icon-wrapper {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  margin-bottom: 15px;
+}
+
+/* Стили для пустых img */
+.app-icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 28px;
+}
+
+/* Красные уведомления (Бейджи) */
+.badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: #ff0000;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 7px;
+  border-radius: 20px;
+  min-width: 24px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+}
+
+/* Названия приложений */
+.app-name {
+  font-size: 22px;
+  font-weight: bold;
+  color: #000000;
+}
